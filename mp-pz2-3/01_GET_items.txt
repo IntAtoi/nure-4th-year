@@ -1,0 +1,42 @@
+GET http://127.0.0.1:5000/items
+Status: 200 OK
+
+=== Request Headers ===
+cache-control: no-cache
+postman-token: 2dc8a4ae-57ae-4f09-9095-55d1f4d6a1e3
+host: 127.0.0.1:5000
+user-agent: PostmanRuntime/2.11.2
+accept: */*
+accept-encoding: gzip, deflate, br
+connection: keep-alive
+authorization: Basic YWRtaW46MTExMQ==
+
+=== Request Body ===
+(empty)
+
+=== Response Headers ===
+server: Werkzeug/3.1.9 Python/3.12.3
+date: Thu, 19 Nov 2026 16:16:02 GMT
+content-type: application/json
+content-length: 264
+connection: close
+
+=== Response Body ===
+{
+  "items": [
+    {
+      "color": "silver",
+      "id": 1,
+      "name": "Laptop",
+      "price": 1200.0,
+      "size": "15-inch"
+    },
+    {
+      "color": "black",
+      "id": 2,
+      "name": "Mouse",
+      "price": 25.5,
+      "size": "compact"
+    }
+  ]
+}

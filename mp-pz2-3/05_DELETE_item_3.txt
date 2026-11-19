@@ -1,0 +1,28 @@
+DELETE http://127.0.0.1:5000/items/3
+Status: 200 OK
+
+=== Request Headers ===
+cache-control: no-cache
+postman-token: 33be4211-85fd-44f6-b3f1-1e4e0587f278
+host: 127.0.0.1:5000
+user-agent: PostmanRuntime/2.11.2
+accept: */*
+accept-encoding: gzip, deflate, br
+connection: keep-alive
+authorization: Basic YWRtaW46MTExMQ==
+
+=== Request Body ===
+(empty)
+
+=== Response Headers ===
+server: Werkzeug/3.1.9 Python/3.12.3
+date: Thu, 19 Nov 2026 16:17:08 GMT
+content-type: application/json
+content-length: 65
+connection: close
+
+=== Response Body ===
+{
+  "message": "Item 3 deleted successfully",
+  "result": true
+}

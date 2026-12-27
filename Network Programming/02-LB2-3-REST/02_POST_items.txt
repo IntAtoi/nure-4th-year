@@ -1,0 +1,40 @@
+POST http://127.0.0.1:5000/items
+Status: 201 CREATED
+
+=== Request Headers ===
+cache-control: no-cache
+postman-token: 5d4a0f42-71e6-4887-87b5-76cb08b8ee43
+content-type: application/json
+content-length: 82
+host: 127.0.0.1:5000
+user-agent: PostmanRuntime/2.11.2
+accept: */*
+accept-encoding: gzip, deflate, br
+connection: keep-alive
+authorization: Basic YWRtaW46MTExMQ==
+
+=== Request Body ===
+{
+  "name": "Keyboard",
+  "price": 75,
+  "color": "black",
+  "size": "full-size"
+}
+
+=== Response Headers ===
+server: Werkzeug/3.1.9 Python/3.12.3
+date: Thu, 19 Nov 2026 16:16:25 GMT
+content-type: application/json
+content-length: 120
+connection: close
+
+=== Response Body ===
+{
+  "item": {
+    "color": "black",
+    "id": 3,
+    "name": "Keyboard",
+    "price": 75,
+    "size": "full-size"
+  }
+}

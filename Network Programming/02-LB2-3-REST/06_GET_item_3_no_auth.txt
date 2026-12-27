@@ -1,0 +1,27 @@
+GET http://127.0.0.1:5000/items/3
+Status: 401 UNAUTHORIZED
+
+=== Request Headers ===
+cache-control: no-cache
+postman-token: ab315037-d5bc-48da-bf02-39f076dc62da
+host: 127.0.0.1:5000
+user-agent: PostmanRuntime/2.11.2
+accept: */*
+accept-encoding: gzip, deflate, br
+connection: keep-alive
+
+=== Request Body ===
+(empty)
+
+=== Response Headers ===
+server: Werkzeug/3.1.9 Python/3.12.3
+date: Thu, 19 Nov 2026 16:17:15 GMT
+content-type: application/json
+content-length: 37
+www-authenticate: Basic realm="Authentication Required"
+connection: close
+
+=== Response Body ===
+{
+  "error": "Unauthorized access"
+}

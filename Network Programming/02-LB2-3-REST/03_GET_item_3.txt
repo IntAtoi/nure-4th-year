@@ -1,0 +1,33 @@
+GET http://127.0.0.1:5000/items/3
+Status: 200 OK
+
+=== Request Headers ===
+cache-control: no-cache
+postman-token: d290f65a-170f-4ef0-a6c9-f7f9e39b978b
+host: 127.0.0.1:5000
+user-agent: PostmanRuntime/2.11.2
+accept: */*
+accept-encoding: gzip, deflate, br
+connection: keep-alive
+authorization: Basic YWRtaW46MTExMQ==
+
+=== Request Body ===
+(empty)
+
+=== Response Headers ===
+server: Werkzeug/3.1.9 Python/3.12.3
+date: Thu, 19 Nov 2026 16:16:36 GMT
+content-type: application/json
+content-length: 120
+connection: close
+
+=== Response Body ===
+{
+  "item": {
+    "color": "black",
+    "id": 3,
+    "name": "Keyboard",
+    "price": 75,
+    "size": "full-size"
+  }
+}

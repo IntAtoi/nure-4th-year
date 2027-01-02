@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+data/chroma/
+data/pages/
+data/chunks.jsonl
+%USERP~1/
